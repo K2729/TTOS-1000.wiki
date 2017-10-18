@@ -36,5 +36,8 @@ Meidän on ymmärrettävä miten lisäämme prosessimme arvoa suoraan raaka-aine
 
 - [http://leanmanufacturingtools.org/34/lean-manufacturing-definition-2/](http://leanmanufacturingtools.org/34/lean-manufacturing-definition-2/)
 
+## Aiheeseen liittyvää
+
+- [https://github.com/JAMKPROJ/TTOS1000-GT0/blob/master/six-sigma](https://github.com/JAMKPROJ/TTOS1000-GT0/blob/master/six-sigma)
 
 
