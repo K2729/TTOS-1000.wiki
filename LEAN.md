@@ -40,4 +40,6 @@ Meidän on ymmärrettävä miten lisäämme prosessimme arvoa suoraan raaka-aine
 
 - [https://github.com/JAMKPROJ/TTOS1000-GT0/blob/master/six-sigma](https://github.com/JAMKPROJ/TTOS1000-GT0/blob/master/six-sigma)
 
+- [https://github.com/JAMKPROJ/TTOS1000-GT0/blob/master/kettera-kehittaminen](https://github.com/JAMKPROJ/TTOS1000-GT0/blob/master/kettera-kehittaminen)
+
 
